@@ -1,3 +1,5 @@
+🌐 **Portfolio:** [View My Portfolio](https://benakaraj-portfolio.netlify.app)
+
 <!-- 👋 Hi there — Welcome to my GitHub Profile -->
 
 <!-- Header Animation -->
